@@ -3,10 +3,10 @@
 Aplikasi GUI **Pendaftaran Kegiatan Mahasiswa** yang dibangun menggunakan pustaka standar Python (`tkinter` dan `tkinter.ttk`) untuk memenuhi tugas Praktikum Pemrograman Berorientasi Objek (PBO) Sesi 11.
 
 > **Identitas Mahasiswa** *(lengkapi sesuai data Anda)*:
-> - **Nama**: `[Nama Lengkap]`
-> - **NIM**: `[NIM]`
-> - **Kelas**: `[Kelas]`
-> - **Tanggal**: `[Tanggal Pengerjaan]`
+> - **Nama**: Abbi Maulanha Malik
+> - **NIM**: 2595114007
+> - **Kelas**: TI A
+> - **Tanggal**: 08/12/2026
 
 ---
 
